@@ -2,7 +2,7 @@
  [![GitHub release](https://img.shields.io/github/v/release/CEID-HPCLAB/Mneme.jl?include_prereleases&color=%238FD9FB)](https://github.com/CEID-HPCLAB/Mneme.jl/releases)
 [![License](https://img.shields.io/badge/License-Apache--2.0-FFDEAD)](https://www.apache.org/licenses/LICENSE-2.0)  <br>
 [![Julia](https://img.shields.io/badge/Julia-1.12-purple?logo=julia&logoColor=white)](https://julialang.org)
-![Torcalia](https://img.shields.io/github/v/release/CEID-HPCLAB/Torcalia.jl?label=Torcalia&color=C94F00&style=flat&logo=dna&logoColor=white)
+[![Torcalia](https://img.shields.io/github/v/release/CEID-HPCLAB/Torcalia.jl?label=Torcalia&color=C94F00&style=flat&logo=dna&logoColor=white)](https://github.com/CEID-HPCLAB/Torcalia.jl/tree/v0.1.0)
 ![HPC](https://img.shields.io/badge/HPC-228B22?style=flat&logo=dna&logoColor=white)
 ![Data Preprocessing](https://img.shields.io/badge/Data%20Preprocessing-001594?style=flat&logo=dna&logoColor=white)
 
