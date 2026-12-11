@@ -1,9 +1,21 @@
-# 🔥 Mneme.jl: Parallel Out-of-Core Tabular Data Preprocessing in Julia
- [![GitHub release](https://img.shields.io/github/v/release/CEID-HPCLAB/Mneme.jl?include_prereleases&color=%238FD9FB)](https://github.com/CEID-HPCLAB/Mneme.jl/releases)
-[![License](https://img.shields.io/badge/License-Apache--2.0-FFDEAD)](https://www.apache.org/licenses/LICENSE-2.0)  <br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://ghrb.waren.build/render/banner?header=%21%5Bicon+src%3D%22https%3A%2F%2Fraw.githubusercontent.com%2FCEID-HPCLAB%2FMneme.jl%2Fmain%2Fdocs%2FLogo_dark.png%22+w%3D%22130%25%22%5D+Mneme.jl&bg=161B22-21262D&color=E6EDF3&headerfont=Fraunces">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://ghrb.waren.build/render/banner?header=%21%5Bicon+src%3D%22https%3A%2F%2Fraw.githubusercontent.com%2FCEID-HPCLAB%2FMneme.jl%2Fmain%2Fdocs%2FLogo_light.png%22+w%3D%22130%25%22%5D+Mneme.jl&bg=F6F7FF-E9ECFA&color=1F2328&headerfont=Fraunces">
+    <img alt="Mneme.jl" width="100%"
+      src="https://ghrb.waren.build/render/banner?header=%21%5Bicon+src%3D%22https%3A%2F%2Fraw.githubusercontent.com%2FCEID-HPCLAB%2FMneme.jl%2Fmain%2Fdocs%2FLogo_light.png%22+w%3D%22130%25%22%5D+Mneme.jl&bg=F6F7FF-E9ECFA&color=1F2328&headerfont=Fraunces">
+  </picture>
+</p>
+
+# Mneme.jl: Parallel Out-of-Core Tabular Data Preprocessing in Julia
+
 [![Julia](https://img.shields.io/badge/Julia-1.12-purple?logo=julia&logoColor=white)](https://julialang.org)
 [![Torcalia](https://img.shields.io/github/v/release/CEID-HPCLAB/Torcalia.jl?label=Torcalia&color=C94F00&style=flat&logo=dna&logoColor=white)](https://github.com/CEID-HPCLAB/Torcalia.jl/tree/v0.1.0)
-![HPC](https://img.shields.io/badge/HPC-228B22?style=flat&logo=dna&logoColor=white)
+[![GitHub release](https://img.shields.io/github/v/release/CEID-HPCLAB/Mneme.jl?include_prereleases&color=%238FD9FB)](https://github.com/CEID-HPCLAB/Mneme.jl/releases)
+[![License](https://img.shields.io/badge/License-Apache--2.0-FFDEAD)](https://www.apache.org/licenses/LICENSE-2.0)  <br>
+![HPC](https://img.shields.io/badge/High--Performance%20Computing-HPC-green)
 ![Data Preprocessing](https://img.shields.io/badge/Data%20Preprocessing-001594?style=flat&logo=dna&logoColor=white)
 
 **Mneme.jl** is a high-level parallel preprocessing framework for large-scale tabular data. Built on top of [Torcalia.jl](https://github.com/CEID-HPCLAB/Torcalia.jl), Mneme.jl employs an MPI-based hybrid parallelism scheme inspired by the MapReduce paradigm, which combines MPI multiprocessing and Julia-native multithreading to efficiently support out-of-core preprocessing of tabular datasets on multi-node systems (clusters).
